@@ -1,23 +1,42 @@
-Follow these steps:
+# BookBridge
 
-Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+## Overview
+BookBridge is a community-driven platform that connects people who want to donate books with those who need them. It helps users share, request, and discover books while promoting accessibility to education and knowledge.
 
-Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+## Features
+- User Authentication
+- Book Donation Listings
+- Book Request System
+- User Dashboard
+- Search and Browse Books
+- Notifications for Requests
+- Responsive Design
 
-Step 3: Install the necessary dependencies.
-npm i
-
-Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
+## Technologies Used
 - React
-- shadcn-ui
+- TypeScript
+- Vite
 - Tailwind CSS
+- Supabase
+
+## How It Works
+1. Users create an account or log in.
+2. Donors list books they want to share.
+3. Readers browse available books and send requests.
+4. Donors review requests and connect with interested users.
+5. Books are shared within the community.
+
+## Benefits
+- Encourages book reuse
+- Supports students and readers
+- Builds a knowledge-sharing community
+- Reduces book wastage
+
+## Future Improvements
+- Chat System
+- Location-Based Matching
+- Book Recommendations
+- Mobile Application
+
+## Author
+Jhansi Lakshmi Goday
